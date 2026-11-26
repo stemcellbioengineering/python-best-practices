@@ -5,7 +5,6 @@ A short, practical guide to writing better Python for people who use it as a too
 
 *Intended audience:* You already know enough Python to write notebooks or scripts for data analysis and visualization. This guide covers the tools and habits that make those scripts **reproducible, shareable, and less likely to break**, without turning you into a full-time software engineer.
 
----
 ## How to use this guide
 
 Each topic stands alone. If you are new to all of this, read them in order; topics 1–4 give the most benefit for the least effort. Advanced material is placed at the end of each chapter and can be skipped on a first read.
