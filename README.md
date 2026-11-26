@@ -1,19 +1,14 @@
-# Guide: Best Practices for Scientific Computing With Python
+# Guide: Best Practices for Scientific Computing with Python
 
-A short, practical guide to writing better Python for people who use it as a tool but don't write it for a living.
+A short, practical guide to writing better Python for people who use it as a tool for science.
 
-You already know enough Python to write scripts. This guide covers the tools and habits that make those scripts **reproducible, shareable, and less likely to break**, without turning you into a full-time software engineer.
-
-## Objectives
-
-- Lower the barrier to setting up and using standard development tools.
-- Promote coding practices that make your results easier to trust and reproduce.
+**Audience:** You already know enough Python to write notebooks or scripts for data analysis and visualization. This guide covers the tools and habits that make those scripts **reproducible, shareable, and less likely to break**, without turning you into a full-time software engineer.
 
 ## How to use this guide
 
-Each chapter stands alone. If you are new to all of this, read them in order; chapters 1–4 give the most benefit for the least effort. Advanced material is placed at the end of each chapter and can be skipped on a first read.
+Each topic stands alone. If you are new to all of this, read them in order; topics 1–4 give the most benefit for the least effort. Advanced material is placed at the end of each chapter and can be skipped on a first read.
 
-| # | Chapter | You will learn |
+| # | Topics | You will learn |
 |---|---------|----------------|
 | 1 | [Version control with Git](01-version-control.md) | Track changes, undo mistakes, collaborate, contribute to others' projects |
 | 2 | [Dependency management](02-dependency-management.md) | Isolated, reproducible environments with `uv` or `conda` |
@@ -21,8 +16,6 @@ Each chapter stands alone. If you are new to all of this, read them in order; ch
 | 4 | [Coding tools](04-coding-tools.md) | Type checking, linting/formatting, and automated tests |
 | 5 | [Using Claude Code](05-claude-code.md) | AI-assisted coding with guardrails, `CLAUDE.md`, hooks, and skills |
 | 6 | [Creating packages](06-packaging.md) | Documentation, installable packages, PyPI, Read the Docs |
-
-An example [`CLAUDE.md`](examples/CLAUDE.md) that you can adapt for your own projects is in the `examples/` directory.
 
 ## TL;DR
 
@@ -38,7 +31,7 @@ If you read nothing else:
 ## Prerequisites
 
 - Basic Python (functions, imports, running scripts).
-- Comfort opening a terminal (PowerShell on Windows, Terminal on macOS/Linux). Commands in this guide are shown for a generic shell; Windows differences are noted where they matter.
+- Comfort opening a terminal (PowerShell on Windows, Terminal on macOS/Linux) and running basic commands. The commands in this guide are shown for a generic shell; Windows differences are noted where they matter.
 
 ## A suggested project layout
 

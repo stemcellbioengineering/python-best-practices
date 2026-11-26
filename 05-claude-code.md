@@ -2,7 +2,7 @@
 
 [Claude Code](https://code.claude.com/docs/en/overview) is an AI coding assistant from Anthropic that runs in your terminal (and in your IDE). It can read your project, edit files, run commands such as tests, and use git, all by following plain-English instructions.
 
-For scientists it is useful for writing boilerplate, refactoring scripts into functions, writing tests, explaining unfamiliar code, and debugging error messages. It requires a Claude subscription (Pro, Max, Team, or Enterprise) or an Anthropic API account.
+For scientists, it is useful for writing boilerplate, refactoring scripts into functions, writing tests, explaining unfamiliar code, and debugging error messages. It requires a Claude subscription (Pro, Max, Team, or Enterprise) or an Anthropic API account.
 
 > **Use it with care.** AI-generated code can be plausible but wrong, and a subtly incorrect analysis is worse than an obvious crash. Always read the changes, run your tests, and sanity-check results against known answers. Work in a git repository so every change can be reviewed and undone. Follow your institution's and journal's policies on AI use, and don't give it sensitive or restricted data.
 
