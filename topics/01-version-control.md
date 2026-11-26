@@ -58,7 +58,7 @@ git switch -c experiment       # try something on a new branch
 - **Commit small and often**, one logical change per commit. Commit when something works.
 - **Write useful messages.** Short imperative summary (`Fix off-by-one in baseline correction`); say *why* in the body if it isn't obvious.
 - **Use branches** for experiments or new features; merge when they work. Keep `main` in a runnable state.
-- **Use a `.gitignore`** so you don't commit junk. At minimum:
+- **Use a `../.gitignore`** so you don't commit junk. At minimum:
   ```gitignore
   .venv/
   __pycache__/

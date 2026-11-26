@@ -1,21 +1,23 @@
+![python-logo](images/Python_logo_and_wordmark.svg)
 # Guide: Best Practices for Scientific Computing with Python
 
 A short, practical guide to writing better Python for people who use it as a tool for science.
 
-**Audience:** You already know enough Python to write notebooks or scripts for data analysis and visualization. This guide covers the tools and habits that make those scripts **reproducible, shareable, and less likely to break**, without turning you into a full-time software engineer.
+*Intended audience:* You already know enough Python to write notebooks or scripts for data analysis and visualization. This guide covers the tools and habits that make those scripts **reproducible, shareable, and less likely to break**, without turning you into a full-time software engineer.
 
+---
 ## How to use this guide
 
 Each topic stands alone. If you are new to all of this, read them in order; topics 1–4 give the most benefit for the least effort. Advanced material is placed at the end of each chapter and can be skipped on a first read.
 
 | # | Topics | You will learn |
 |---|---------|----------------|
-| 1 | [Version control with Git](01-version-control.md) | Track changes, undo mistakes, collaborate, contribute to others' projects |
-| 2 | [Dependency management](02-dependency-management.md) | Isolated, reproducible environments with `uv` or `conda` |
-| 3 | [IDEs](03-ides.md) | Choose and configure VS Code or PyCharm |
-| 4 | [Coding tools](04-coding-tools.md) | Type checking, linting/formatting, and automated tests |
-| 5 | [Using Claude Code](05-claude-code.md) | AI-assisted coding with guardrails, `CLAUDE.md`, hooks, and skills |
-| 6 | [Creating packages](06-packaging.md) | Documentation, installable packages, PyPI, Read the Docs |
+| 1 | [Version control with Git](topics/01-version-control.md) | Track changes, undo mistakes, collaborate, contribute to others' projects |
+| 2 | [Dependency management](topics/02-dependency-management.md) | Isolated, reproducible environments with `uv` or `conda` |
+| 3 | [IDEs](topics/03-ides.md) | Choose and configure VS Code or PyCharm |
+| 4 | [Coding tools](topics/04-coding-tools.md) | Type checking, linting/formatting, and automated tests |
+| 5 | [Using Claude Code](topics/05-claude-code.md) | AI-assisted coding with guardrails, `CLAUDE.md`, hooks, and skills |
+| 6 | [Creating packages](topics/06-packaging.md) | Documentation, installable packages, PyPI, Read the Docs |
 
 ## TL;DR
 
@@ -57,3 +59,6 @@ my-analysis/
 - [Good Enough Practices in Scientific Computing](https://doi.org/10.1371/journal.pcbi.1005510) – Wilson et al., PLOS Computational Biology, 2017.
 - [Python Packaging User Guide](https://packaging.python.org/) – the authoritative packaging reference.
 - [The Python Tutorial](https://docs.python.org/3/tutorial/) – official language documentation.
+
+---
+*"Python" and the Python logos are trademarks of the Python Software Foundation*

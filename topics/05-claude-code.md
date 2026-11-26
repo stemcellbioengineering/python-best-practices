@@ -73,7 +73,7 @@ Python package analyzing sea-level time series. Managed with uv.
 - All sea-level values are in millimetres; timestamps are UTC.
 ```
 
-A fuller template is in [`examples/CLAUDE.md`](examples/CLAUDE.md). Tips: keep it under ~200 lines; prefer "do X" with a reason over long lists; update it whenever Claude makes the same mistake twice; use `@path/to/file.md` to import other files; type `#` at the prompt to add a note to memory.
+A fuller template is in [`../examples/CLAUDE.md`](../examples/CLAUDE.md). Tips: keep it under ~200 lines; prefer "do X" with a reason over long lists; update it whenever Claude makes the same mistake twice; use `@path/to/file.md` to import other files; type `#` at the prompt to add a note to memory.
 
 ## Using hooks to control behavior and enforce guardrails
 

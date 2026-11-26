@@ -76,7 +76,7 @@ Other options: [JupyterLab](https://jupyter.org/) (notebooks), [Spyder](https://
 - **Enable format-on-save** so style never needs a thought.
 - **Show type and lint errors** in the editor and fix them as they appear (chapter 4).
 - **Learn ~10 keyboard shortcuts**: go to definition, find usages, rename, run, debug, command palette/search everywhere.
-- **Commit editor settings that help the team** (`.vscode/settings.json`); keep personal ones out. PyCharm's `.idea/` folder is usually git-ignored except for shared run configurations.
+- **Commit editor settings that help the team** (`.vscode/settings.json`); keep personal ones out. PyCharm's `../.idea` folder is usually git-ignored except for shared run configurations.
 - **Notebooks vs scripts:** notebooks are great for exploration; move reusable logic into `.py` modules that notebooks import, so it can be tested and reviewed.
 
 ## Advanced
